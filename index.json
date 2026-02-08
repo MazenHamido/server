@@ -1,0 +1,584 @@
+[
+{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+}
+,{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+},{
+  "resource": "/file:///c%3A/Users/PC/Desktop/server/main.js",
+  "owner": "typescript",
+  "code": {
+    "value": "1005",
+    "target": {
+      "$mid": 1,
+      "external": "https://typescript-eslint.io/rules/semi",
+      "path": "/rules/semi",
+      "scheme": "https",
+      "authority": "typescript-eslint.io"
+    }
+  },
+  "severity": 8,
+  "message": "';' expected.",
+  "source": "ts",
+  "startLineNumber": 11,
+  "startColumn": 1,
+  "endLineNumber": 11,
+  "endColumn": 1
+}
+]
